@@ -42,7 +42,7 @@ I've chosen an arduino r4 uno to power theese servos, as they can be wired direc
 - **Power the arduino using usb-c (at least 10W)**
 - Upload the code in "software" to the arduino.
 
-<img src="images/wiring.png" alt="wiring/schematic" width="600">
+<img src="images/wiring 1.png" alt="wiring/schematic" width="600">
 Simplified wiring guide.
 
 ### Information:
