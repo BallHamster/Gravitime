@@ -52,3 +52,14 @@ Simplified wiring guide.
 ## Onshape link
 https://cad.onshape.com/documents/b683d5f55b404201be346fde/w/f1573c88cc16927f3c916434/e/e0e74863f766d278000a5b16?renderMode=0&uiState=6b087316b378dda2f0abfcb9
 
+# BOM
+| Item | Pcs | Link | Price for all needed parts/min order ($) |
+|---|---:|---|---:|
+| xiros® deep groove ball bearings xirodur® B180 | 4 | [Product](https://www.igus.eu/product/xiros_radial_B180_ES_B180?artnr=BB-623-B180-30-ES) | 10.32 |
+| Feetech FS90R Micro Servo | 2 | [AliExpress](https://www.aliexpress.com/item/1005005648279271.html?) | 16.00 |
+| Fishing line | 1(m) | [AliExpress](https://www.aliexpress.com/item/1005003191400871.html) | 1.00 |
+| Magnetic balls | 2 | [Neomagnete](https://www.neomagnete.de/en/set-2pcs-d7mm-n35-neodym-sphere-magnet-with-blind-hole-nicuni-set) | 2.10 |
+| Magnets | 2 | [AliExpress](https://www.aliexpress.com/item/1005010074354710.html) | 3.50 |
+| Printing material | 500g | [Allegro](https://allegro.hu/termek/pla-filament-plastspaw-1-75-mm-500-g-fekete-e31ef9bb-e80e-45c3-bfd9-a69e4770905e?) | 3.68 |
+| Arduino r4 minima plus | 1 | [Hestore](https://www.hestore.hu/prod_10044875.html?) | 12.90 |
+|  |  | **Total cost** | **49.95** |
