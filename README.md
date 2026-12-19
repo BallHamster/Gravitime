@@ -61,5 +61,6 @@ https://cad.onshape.com/documents/b683d5f55b404201be346fde/w/f1573c88cc16927f3c9
 | Magnetic balls | 2 | [Neomagnete](https://www.neomagnete.de/en/set-2pcs-d7mm-n35-neodym-sphere-magnet-with-blind-hole-nicuni-set) | 2.10 |
 | Magnets | 2 | [AliExpress](https://www.aliexpress.com/item/1005010074354710.html) | 3.50 |
 | Printing material | 500g | [Allegro](https://allegro.hu/termek/pla-filament-plastspaw-1-75-mm-500-g-fekete-e31ef9bb-e80e-45c3-bfd9-a69e4770905e?) | 3.68 |
+| Total printing cost excluding material (wear, electricity) | 1 | -- | 0.78 |
 | Arduino r4 minima plus | 1 | [Hestore](https://www.hestore.hu/prod_10044875.html?) | 12.90 |
-|  |  | **Total cost** | **49.95** |
+|  |  | **Total cost** | **50.73** |
